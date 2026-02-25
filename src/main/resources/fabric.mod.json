@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "lokoise_music_disk",
+  "version": "1.0.0",
+  "name": "Lokoise music disk",
+  "authors": [
+    "MCreator"
+  ],
+  "contact": {
+    "homepage": "https://mcreator.net",
+    "sources": ""
+  },
+  "license": "Not specified",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.lokoise.musicdisk.LokoiseMusicDiskMod"
+    ],
+    "client": [
+      "com.lokoise.musicdisk.LokoiseMusicDiskModClient"
+    ]
+  },
+  "mixins": [
+    "lokoise_music_disk.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

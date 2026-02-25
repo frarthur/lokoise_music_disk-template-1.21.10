@@ -1,0 +1,56 @@
+{
+  "jemegive": {
+    "subtitle": "subtitles.jemegive",
+    "sounds": [
+      {
+        "name": "lokoise_music_disk:lokoise-je-me-give",
+        "stream": true
+      }
+    ]
+  },
+  "jaimelecreep": {
+    "subtitle": "subtitles.jaimelecreep",
+    "sounds": [
+      {
+        "name": "lokoise_music_disk:lokoise_-_jaime_le_creep",
+        "stream": true
+      }
+    ]
+  },
+  "jfaisdespellesendiams": {
+    "subtitle": "subtitles.jfaisdespellesendiams",
+    "sounds": [
+      {
+        "name": "lokoise_music_disk:lokoise_-_jfais_des_pelles_en_diams",
+        "stream": true
+      }
+    ]
+  },
+  "jgeekunmax": {
+    "subtitle": "subtitles.jgeekunmax",
+    "sounds": [
+      {
+        "name": "lokoise_music_disk:lokoise_-_jgeek_un_max",
+        "stream": true
+      }
+    ]
+  },
+  "tousleszombies": {
+    "subtitle": "subtitles.tousleszombies",
+    "sounds": [
+      {
+        "name": "lokoise_music_disk:lokoise_-_tous_les_zombies",
+        "stream": true
+      }
+    ]
+  },
+  "sfrundebittoutpourri": {
+    "subtitle": "subtitles.sfrundebittoutpourri",
+    "sounds": [
+      {
+        "name": "lokoise_music_disk:lokoise_-_sfr_un_debit_tout_pourri",
+        "stream": true
+      }
+    ]
+  }
+}
